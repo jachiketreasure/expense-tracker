@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Expense Tracker</title>
+  </head>
+  <body>
+    <h2>Expense Tracker</h2>
+
+    <div class="container">
+      <h4>Your Balance</h4>
+      <h1 id="balance">₦0.00</h1>
+
+      <div class="inc-exp-container">
+        <div>
+          <h4>Income</h4>
+          <p id="money-plus" class="money plus">+₦0.00</p>
+        </div>
+        <div>
+          <h4>Expense</h4>
+          <p id="money-minus" class="money minus">-₦0.00</p>
+        </div>
+      </div>
+
+      <h3>History</h3>
+      <div class="search-container">
+        <input type="text" id="search" placeholder="Search transactions..." />
+        <select id="category-filter">
+          <option value="">All Categories</option>
+          <option value="food">🍽️ Food & Dining</option>
+          <option value="transport">🚗 Transport</option>
+          <option value="entertainment">🎬 Entertainment</option>
+          <option value="shopping">🛍️ Shopping</option>
+          <option value="bills">💡 Bills & Utilities</option>
+          <option value="healthcare">🏥 Healthcare</option>
+          <option value="income">💰 Income</option>
+          <option value="other">📝 Other</option>
+        </select>
+      </div>
+      <ul id="list" class="list">
+        <!-- <li class="minus">
+          Cash <span>-$400</span><button class="delete-btn">x</button>
+        </li> -->
+      </ul>
+
+      <h3>Add new transaction</h3>
+      <form id="form">
+        <div class="form-control">
+          <label for="text">Description</label>
+          <input type="text" id="text" placeholder="Enter description..." />
+        </div>
+        <div class="transaction-type">
+          <label>
+            <input type="radio" name="type" value="expense" checked> Expense
+          </label>
+          <label>
+            <input type="radio" name="type" value="income"> Income
+          </label>
+        </div>
+        <div class="form-control">
+          <label for="amount">Amount</label>
+          <input type="number" id="amount" placeholder="Enter amount..." step="0.01" />
+        </div>
+        <div class="form-control">
+          <label for="category">Category</label>
+          <select id="category">
+            <option value="food">🍽️ Food & Dining</option>
+            <option value="transport">🚗 Transport</option>
+            <option value="entertainment">🎬 Entertainment</option>
+            <option value="shopping">🛍️ Shopping</option>
+            <option value="bills">💡 Bills & Utilities</option>
+            <option value="healthcare">🏥 Healthcare</option>
+            <option value="income">💰 Income</option>
+            <option value="other">📝 Other</option>
+          </select>
+        </div>
+        <div class="form-control">
+          <label for="date">Date</label>
+          <input type="date" id="date" />
+        </div>
+        <button class="btn">Add transaction</button>
+      </form>
+      
+      <div class="actions">
+        <button id="export-data" class="btn secondary">Export Data</button>
+        <button id="clear-all" class="btn danger">Clear All Data</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
